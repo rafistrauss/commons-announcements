@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-15T16:03:31.355Z",
+  "lastUpdated": "2026-11-22T16:53:11.592Z",
   "times": {
     "2025-10-03": {
       "fridayMincha": "6:20pm",
@@ -318,6 +318,11 @@
     },
     "2026-12-11": {
       "fridayMincha": "4:13pm",
+      "shabbatMincha": "4:05pm",
+      "shabbatMaariv": "5:10pm"
+    },
+    "2026-12-18": {
+      "fridayMincha": "4:15pm",
       "shabbatMincha": "4:05pm",
       "shabbatMaariv": "5:10pm"
     }
