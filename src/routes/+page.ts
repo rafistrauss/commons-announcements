@@ -630,6 +630,14 @@ export async function load({ url }) {
     ],
     '2026-11-20': [
       "Men's tish tonight hosted by Uri Strauss at 26 Langan Ct. Homemade kugel and cholent! Come prepared to participate — bring a dvar Torah, a song, food or drink!"
+    ],
+    '2026-12-04': [
+      "We regret to announce the passing of Don Weiss, beloved brother of Jason Weiss. Jason will be sitting shiva at his home: 46 Kingland Ct. Building 4<br>" +
+      "<strong>Shiva Hours:</strong><br>" +
+      "• Motzei Shabbos: 7–9 PM<br>" +
+      "• Sunday: 1–5 PM and 7–9 PM<br>" +
+      "• Monday: 7–9 PM",
+      "We bid a fond farewell to Adam and Rebecca Blank as they're shipping up to Boston. We wish them much hatzlacha in their new home!"
     ]
   };
 
