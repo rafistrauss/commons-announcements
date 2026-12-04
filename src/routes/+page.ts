@@ -40,6 +40,25 @@ function getMinyanTimes(fridayDate: Date): {
   };
 }
 
+// Diaspora: starts at Maariv on Dec 4, or Dec 5 before a Gregorian leap year.
+function isVeseinTalUmatar(
+  date: Date,
+  jewishCal: JewishCalendar,
+  service: 'mincha' | 'maariv' | 'shacharit'
+): boolean {
+  const hebMonth = jewishCal.getJewishMonth();
+  const hebDay = jewishCal.getJewishDayOfMonth();
+  if (hebMonth === 1) return hebDay < 15; // Nisan, until Pesach
+  if (hebMonth >= 10 && hebMonth <= 14) return true; // Teves through Adar
+  if (hebMonth === 9 && date.getMonth() === 11) {
+    const nextYear = date.getFullYear() + 1;
+    const nextYearIsLeap = nextYear % 4 === 0 && (nextYear % 100 !== 0 || nextYear % 400 === 0);
+    const startDay = nextYearIsLeap ? 5 : 4;
+    return date.getDate() > startDay || (date.getDate() === startDay && service === 'maariv');
+  }
+  return false;
+}
+
 // Function to get liturgical notices for a specific date and service
 function getLiturgicalNotices(date: Date, service: 'mincha' | 'maariv' | 'shacharit'): { additions: string[], omissions: string[] } {
   const jewishCal = new JewishCalendar(date);
@@ -76,6 +95,10 @@ function getLiturgicalNotices(date: Date, service: 'mincha' | 'maariv' | 'shacha
   // Check for Chanukah
   if (calToCheck.isChanukah()) {
     additionsSet.add('על הניסים');
+  }
+
+  if (isVeseinTalUmatar(date, calToCheck, service)) {
+    additionsSet.add('ותן טל ומטר לברכה');
   }
 
   // Check for L'david season (1 Elul through Hoshanah Rabbah - 21 Tishrei)
