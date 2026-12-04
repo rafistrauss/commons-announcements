@@ -1,6 +1,7 @@
 import { getZmanimJson, JewishCalendar, HebrewDateFormatter, Parsha } from 'kosher-zmanim';
 import minyanTimesData from '$lib/minyan-times.json';
 import { getKiddushLevanaInfo } from '$lib/yomtov-utils';
+import { isVeseinTalUmatarNotice } from '$lib/vesein-tal-umatar';
 
 type MinyanTimesJson = {
   times: {
@@ -76,6 +77,10 @@ function getLiturgicalNotices(date: Date, service: 'mincha' | 'maariv' | 'shacha
   // Check for Chanukah
   if (calToCheck.isChanukah()) {
     additionsSet.add('על הניסים');
+  }
+
+  if (isVeseinTalUmatarNotice(date, service)) {
+    additionsSet.add('ותן טל ומטר לברכה');
   }
 
   // Check for L'david season (1 Elul through Hoshanah Rabbah - 21 Tishrei)
