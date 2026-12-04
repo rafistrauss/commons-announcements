@@ -636,7 +636,8 @@ export async function load({ url }) {
       "<strong>Shiva Hours:</strong><br>" +
       "• Motzei Shabbos: 7–9 PM<br>" +
       "• Sunday: 1–5 PM and 7–9 PM<br>" +
-      "• Monday: 7–9 PM"
+      "• Monday: 7–9 PM",
+      "We bid a fond farewell to Adam and Rebecca Blank as they're shipping up to Boston. We wish them much hatzlacha in their new home!"
     ]
   };
 
