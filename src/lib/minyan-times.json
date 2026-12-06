@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T17:25:44.301Z",
+  "lastUpdated": "2026-12-06T17:39:06.683Z",
   "times": {
     "2025-10-03": {
       "fridayMincha": "6:20pm",
@@ -317,8 +317,8 @@
       "shabbatMaariv": "5:10pm"
     },
     "2026-12-11": {
-      "fridayMincha": "4:13pm",
-      "shabbatMincha": "4:05pm",
+      "fridayMincha": "4:10pm",
+      "shabbatMincha": "4:00pm",
       "shabbatMaariv": "5:10pm"
     },
     "2026-12-18": {
@@ -330,6 +330,11 @@
       "fridayMincha": "4:21pm",
       "shabbatMincha": "4:05pm",
       "shabbatMaariv": "5:15pm"
+    },
+    "2027-01-01": {
+      "fridayMincha": "4:26pm",
+      "shabbatMincha": "4:15pm",
+      "shabbatMaariv": "5:20pm"
     }
   }
 }
