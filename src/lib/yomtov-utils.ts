@@ -290,7 +290,7 @@ export function getKiddushLevanaInfo(
     if (fridayHoursSinceMolad >= MIN_HOURS && fridayHoursSinceMolad <= MAX_HOURS) {
       const fridayJewishCal = new JewishCalendar(fridayObservationTime);
       if (
-        !fridayJewishCal.isYomTov() &&
+        !fridayJewishCal.isYomTovAssurBemelacha() &&
         !(fridayJewishCal.getJewishMonth() === 5 && fridayJewishCal.getJewishDayOfMonth() <= 9)
       ) {
         return {
@@ -316,7 +316,7 @@ export function getKiddushLevanaInfo(
   }
 
   const motzeiShabbatJewishCal = new JewishCalendar(motzeiShabbatNightfall);
-  if (motzeiShabbatJewishCal.isYomTov()) {
+  if (motzeiShabbatJewishCal.isYomTovAssurBemelacha()) {
     return {
       canSayTonight: true,
       reason: 'Yom Tov tonight - say blessing only (no Psalms)',
