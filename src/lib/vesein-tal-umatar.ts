@@ -2,6 +2,10 @@ export function isVeseinTalUmatarNotice(
   date: Date,
   service: 'mincha' | 'maariv' | 'shacharit'
 ): boolean {
+  const dayOfWeek = date.getDay();
+  if (dayOfWeek === 5 && service === 'maariv') return false;
+  if (dayOfWeek === 6 && (service === 'shacharit' || service === 'mincha')) return false;
+
   const month = date.getMonth();
   if (month !== 11 && month !== 0) return false;
 
